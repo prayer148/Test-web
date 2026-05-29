@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mood Wallpaper</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <canvas id="shader" aria-hidden="true"></canvas>
+    <main class="shell">
+      <section class="studio" aria-label="Mood wallpaper studio">
+        <div class="preview">
+          <img id="wallpaperPreview" alt="Selected mood wallpaper preview">
+          <div class="veil"></div>
+          <div class="story">
+            <p id="moodLabel">Calm</p>
+            <h1 id="storyLine">A quiet horizon opens, and the desktop exhales.</h1>
+          </div>
+        </div>
+
+        <aside class="panel" aria-label="Mood controls">
+          <div class="panel-glow"></div>
+          <div class="panel-content">
+            <div>
+              <p class="eyebrow">Zen mode</p>
+              <h2>Choose the vibe.</h2>
+            </div>
+
+            <div id="moodButtons" class="moods" aria-label="Moods"></div>
+
+            <div class="now-playing">
+              <span>Sound source</span>
+              <strong id="musicText">classic pilgrim yoga, breath bowls, soft tanpura</strong>
+            </div>
+
+            <div id="soundButtons" class="sound-grid" aria-label="Sound choices"></div>
+
+            <div class="controls">
+              <button id="newImage" type="button">New source</button>
+              <button id="toggleSound" type="button">Play mood</button>
+              <button id="setWallpaper" type="button" class="primary">Set PC wallpaper</button>
+            </div>
+
+            <p id="status" class="status" role="status">Connected to HD wallpaper pools.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

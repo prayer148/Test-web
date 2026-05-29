@@ -1,0 +1,17 @@
+{
+  "name": "mood-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal mood-based HD wallpaper switcher for Windows.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "wallpaper",
+    "mood",
+    "minimal",
+    "zen"
+  ],
+  "author": "",
+  "license": "MIT"
+}
